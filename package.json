@@ -1,0 +1,1 @@
+{"name":"sky-dominance","version":"1.2.0","private":true,"type":"module","scripts":{"setup":"node setup-vendor.mjs","start":"npx --yes http-server . -p 8000 -c-1"},"dependencies":{"three":"0.160.0"}}
